@@ -1,6 +1,6 @@
-# Project 4 : A full stack app that uses Actor model and REST API
+# Fakeddit - A CLI style Reddit clone built in distributed fashion using Gleam actor model that interacts with REST API.
 
-**Fakeddit** - A CLI style Reddit clone built in distributed fashion using Gleam actor model that interacts with REST API.
+Project 4 of course COP 5615 : Distributed Operating Systems
 
 ## Fakeddit Features
 - User registration and authentication
