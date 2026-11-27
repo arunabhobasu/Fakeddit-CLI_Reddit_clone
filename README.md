@@ -1,4 +1,4 @@
-# Fakeddit - A CLI style Reddit clone built in distributed fashion using Gleam actor model that interacts with REST API.
+# Fakeddit - A CLI style Reddit clone built in distributed fashion using Gleam actor model and REST API.
 
 Project 4 of course COP 5615 : Distributed Operating Systems
 
